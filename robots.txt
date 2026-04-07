@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# Block all search engines from indexing this demo site
+# This is a private demo, not for public access
